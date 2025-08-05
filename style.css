@@ -1,0 +1,443 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+}
+
+p {
+  font-weight: 300;
+  color: #111;
+}
+
+body {
+  min-height: 1000px;
+}
+
+/* banner */
+.banner {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(img/banner1.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.banner .content {
+  max-width: 900px;
+  /* max-width : 900-1000px*/
+  text-align: center;
+}
+
+.banner .content h2 {
+  font-size: 5em;
+  color: #fff;
+}
+
+.banner .content p {
+  font-size: 1em;
+  color: #fff;
+}
+
+/* Header & Menu */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10000;
+  width: 100%;
+  padding: 40px 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.5s;
+}
+
+header.sticky {
+  background-color: #fff;
+  padding: 10px 100px;
+  /* box-shadow: 0 5px 20px rgb(0 0 0 / 50%); */
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+header img {
+  height: 50px;
+}
+
+header .navigation {
+  position: relative;
+  display: flex;
+}
+
+header .navigation li {
+  list-style-type: none;
+  margin-left: 30px;
+}
+
+header .navigation li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 300;
+}
+
+header.sticky .navigation li a {
+  color: #111;
+}
+
+header.sticky .navigation li a:hover {
+  color: #ff9000;
+  transition: 0.5s;
+}
+
+/* about us */
+section {
+  padding: 100px;
+}
+
+.row {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.row .col50 {
+  position: relative;
+  width: 48%;
+}
+
+.title-text {
+  color: #111;
+  font-size: 2em;
+  font-weight: 600;
+}
+
+.row .col50 .imgbox {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.row .col50 .imgbox img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* class */
+.class .title-class {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.class .content {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.class .content .box {
+  width: 340px;
+  margin: 20px;
+  border: 15px solid #fff;
+  box-shadow: 0 5px 20px rgb(0 0 0 /30%);
+}
+
+.class .content .box .imgbox {
+  position: relative;
+  width: 100%;
+  height: 300px;
+}
+
+.class .content .box .imgbox img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.class .content .box .text {
+  padding: 15px 0 15px;
+}
+
+.class .content .box .text h3 {
+  color: #111;
+  text-align: center;
+  font-weight: 700;
+}
+
+.class .title-class .btn {
+  font-size: 1em;
+  color: #fff;
+  background-color: #ff9000;
+  display: inline-block;
+  padding: 10px 30px;
+  margin-top: 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: 0.5s;
+}
+
+.class .title-class .btn:hover {
+  letter-spacing: 7px;
+}
+
+/* expert */
+.expert .title {
+  text-align: center;
+}
+
+.expert .content {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  flex-direction: row;
+  margin-top: 40px;
+}
+
+.expert .content .box {
+  width: 250px;
+  margin: 15px;
+}
+
+.expert .content .box .imgbox {
+  position: relative;
+  width: 100%;
+  height: 300px;
+}
+
+.expert .content .box .imgbox img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.expert .content .box .text {
+  padding: 15px 0 5px;
+}
+
+.expert .content .box .text h3 {
+  font-weight: 400;
+  color: #111;
+}
+
+/* testimonials */
+.testi {
+  background: url(img/12.jpg);
+  background-size: cover;
+}
+
+.white .title-text,
+.white p {
+  color: #fff;
+}
+
+.testi .content {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  flex-direction: row;
+  margin-top: 40px;
+}
+
+.testi .content .box {
+  width: 340px;
+  margin: 20px;
+  padding: 40px;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.testi .content .box .imgbox {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  margin-bottom: 20px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.testi .content .box .imgbox img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.testi .content .box .text {
+  text-align: center;
+}
+
+.testi .content .box .text p {
+  color: #666;
+  font-style: italic;
+}
+
+.testi .content .box .text h3 {
+  margin: 20px;
+  color: #111;
+  font-size: 1em;
+  color: #ff9000;
+  font-weight: 600;
+}
+
+/* copyright text */
+.copyright {
+  padding: 10px 40px;
+  text-align: center;
+  background-color: #111;
+}
+
+.copyright p {
+  color: #fff;
+}
+
+.copyright a {
+  color: #ff9000;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* hover effect */
+/* header nav ul li.active {
+    background-color: #3b49df;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+header nav ul li.active a {
+    color: #ffffff;
+} */
+
+/* mobile resize */
+@media (max-width: 991px) {
+  /* header */
+  header,
+  header.sticky {
+    padding: 10px 20px;
+  }
+
+  /* filter invert */
+  header.sticky .menuToggle {
+    filter: invert(1);
+    /* untuk membalikkan nilai negatif
+        warna dasar putih dibalik jadi warna hitam */
+  }
+
+  header .navigation {
+    display: none;
+  }
+
+  /* Munculkan menu setelah active */
+  header .navigation.active {
+    width: 100%;
+    height: calc(100% - 70px);
+    /* calc artinya kita bisa menggunakan operator aritmatika didalamahnya
+        kali , bagi , kurang, tambah dll */
+    background-color: #fff;
+    position: fixed;
+    top: 70px;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  header .navigation li {
+    margin-left: 0;
+  }
+
+  header .navigation li a {
+    color: #111;
+    font-size: 2em;
+  }
+
+  /* munculkan menutoggle */
+  .menuToggle {
+    position: relative;
+    height: 40px;
+    width: 40px;
+    background-image: url(img/menu.png);
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+    margin-left: auto;
+  }
+
+  /* munculkan button exit */
+  .menuToggle.active {
+    background-image: url(img/close.png);
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  .banner .content h2 {
+    font-size: 3em;
+  }
+
+  /* about us */
+  section {
+    padding: 40px;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+
+  .row .col50 {
+    position: relative;
+    width: 100%;
+  }
+
+  .row .col50 .title-text,
+  .row .col50 p {
+    text-align: center;
+  }
+
+  .row .col50 .imgbox {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner .content h2 {
+    font-size: 2em;
+  }
+
+  .row .col50 .imgbox img {
+    background-position: center;
+  }
+}
